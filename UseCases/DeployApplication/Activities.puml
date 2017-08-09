@@ -1,0 +1,10 @@
+@startuml
+|Application Developer|
+start
+|#aaffff|ApplicationManager|
+:Deploy an Application;
+|#ffffaa|ArtifactRepository|
+:Publish an Application;
+|Application Developer|
+stop
+@enduml
