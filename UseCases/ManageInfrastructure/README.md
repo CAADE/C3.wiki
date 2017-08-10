@@ -1,11 +1,11 @@
 # Manage Infrastructure
-The [Operations Manager](../../Actors/OperationsManager/README.md) interacts with [Operations Manager](../../OperationsManager/README.md)
+The [Operations Manager](../../Actors/OperationsManager/OperationsManager.md) interacts with [Operations Manager](../../OperationsManager/OperationsManager.md)
 to create, modify and remove infrastructure items (Compute, Storage, Network). This should be
 a pass-thru to the SDI layers through the Cloud Broker.
 
 # Actors
 
-* [Operations Manager](../../Actors/OperationsManager/README.md)
+* [Operations Manager](../../Actors/OperationsManager/OperationsManager.md)
 
 # Activities
 

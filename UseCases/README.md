@@ -1,6 +1,6 @@
 # High Level Use Cases for UHC
 
-* [Create Application](CreateApplication/README.md) - from application stack.
+* [Create Application](CreateApplication/CreateApplication.md) - from application stack.
 * [Run Application](RunApplication/README.md) - on multiple environments, includes debug and execute
 * [Deploy Application](DeployApplication/README.md) - on multiple environments (Production, Test, etc...)
 * [Manage Application Stack](ManageApplicationStack/README.md) - includes creation, modification and version control for multiple environments.
@@ -13,6 +13,6 @@
 ![Image](HighLevelUseCases.png)
 
 ## Actors
-* [Application Developer](../Actors/ApplicationDeveloper/README.md)
-* [Operations Engineer](../Actors/OperationsManager/README.md)
-* [Stack Developer](../Actors/StackDeveloper/README.md)
+* [Application Developer](../Actors/ApplicationDeveloper/ApplicationDeveloper.md)
+* [Operations Engineer](../Actors/OperationsManager/OperationsManager.md)
+* [Stack Developer](../Actors/StackDeveloper/StackDeveloper.md)

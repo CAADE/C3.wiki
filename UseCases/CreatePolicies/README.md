@@ -1,9 +1,9 @@
 # Create Policies
-The [Operations Manager](../../Actors/OperationsManager/README.md) interacts with [Operations Manager](../../OperationsManger/README.md)
+The [Operations Manager](../../Actors/OperationsManager/OperationsManager.md) interacts with [Operations Manager](../../OperationsManger/README.md)
 
 # Actors
 
-* [Operations Manager](../../Actors/OperationsManager/README.md)
+* [Operations Manager](../../Actors/OperationsManager/OperationsManager.md)
 
 # Activities
 

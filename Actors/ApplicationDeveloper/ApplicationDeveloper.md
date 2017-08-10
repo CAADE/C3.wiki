@@ -27,20 +27,20 @@ TBD
 
 Examples on how to use UHC
 
-### [Create Application](../../ApplicationManager/CreateApplication/README.md)
+### [Create Application](../../ApplicationManager/CreateApplication/CreateApplication.md)
 
 ```
 # UHC app create <Application Name> --stack=<Application Stack>  # creates a new application from selected stack
 ```
 
-### [Get an Application](../../ApplicationManager/GetApplication/README.md)
+### [Get an Application](../../ApplicationManager/GetApplication/GetApplication.md)
 Allow the developer to attach an existing application to a project.
 Great if they want to share an application or re-attach an application to a project.
 ```
 # UHC app clone <Application Name> [--version=<Application Version>]
 ```
 
-### <a id="launch-application"></a>[Launch an Application in an environment](../../ApplicationManager/LaunchApplication/README.md)
+### <a id="launch-application"></a>[Launch an Application in an environment](../../ApplicationManager/LaunchApplication/LaunchApplication.md)
 
 This command should make sure that the application is up. If the application is already up
 then it should just return that it is up. If it is not up yet then it should launch the application.
@@ -64,7 +64,7 @@ This behavior should be consistent across all of the environments.
 # UHC up worker --env=test   # Launch the nodejs worker service in the test environment
 ```
 
-### <a id="update-application"></a>[Update an application](../../ApplicationManager/UpdateApplication/README.md)
+### <a id="update-application"></a>[Update an application](../../ApplicationManager/UpdateApplication/UpdateApplication.md)
 When developers are working they need to update the application with new source code.
 This could include any or all of the services in the application. The developer should be able
 to update all of the services, one service and any number of services. The source code at the
@@ -89,9 +89,9 @@ service and the service is told to update. This could mean restart or just updat
 # UHC upgrade mongo --env=test   # in the test environment
 # UHC upgrade mongo --version=3.2.0   # upgrade to specific version
 ```
-The [Operations Engineer](../OperationsManager/README.md) is responsible for naming and creating environments.
+The [Operations Engineer](../OperationsManager/OperationsManager.md) is responsible for naming and creating environments.
 
-### <a id="run-command"></a>[Run a Command](../../ApplicationManager/RunCommand/README.md)
+### <a id="run-command"></a>[Run a Command](../../ApplicationManager/RunCommand/RunCommand.md)
 Running a command might not seem like it makes sense in the case of an application, but there are several times when
 a developer will want to test, or control their application while they are developing it. All commands are run in the
 same security context and environment as the application is currently running or you can specify. You can also specify

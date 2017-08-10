@@ -9,7 +9,7 @@ file if needed.
 
 ### Users
 
-* [Application Developer](../../Actors/ApplicationDeveloper/README.md) - See command line [examples](../../Actors/ApplicationDeveloper/README.md#deploy-application)
+* [Application Developer](../../Actors/ApplicationDeveloper/ApplicationDeveloper.md) - See command line [examples](../../Actors/ApplicationDeveloper/ApplicationDeveloper.md#deploy-application)
 
 ### Systems
 

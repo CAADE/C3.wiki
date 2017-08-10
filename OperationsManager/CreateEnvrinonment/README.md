@@ -6,7 +6,7 @@
 
 ### Users
 
-* Operations Manager - See [examples](../../Actors/OperationsManager/README.md#create-environment)
+* Operations Manager - See [examples](../../Actors/OperationsManager/OperationsManager.md#create-environment)
 
 ### Systems
 

@@ -10,8 +10,8 @@ as a set of yaml or json files.
 
 ### Users
 
-* [Application Developer](../../Actors/ApplicationDeveloper/README.md) - See command line [examples](../../Actors/ApplicationDeveloper/README.md#get-an-application)
+* [Application Developer](../../Actors/ApplicationDeveloper/ApplicationDeveloper.md) - See command line [examples](../../Actors/ApplicationDeveloper/ApplicationDeveloper.md#get-an-application)
 
 ### Systems
 
-* [Application Manager](../README.md)
+* [Application Manager](../ApplicationManager.md)

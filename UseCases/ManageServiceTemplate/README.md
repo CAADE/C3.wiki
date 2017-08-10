@@ -1,11 +1,11 @@
 # Manage Service Template
-The [Stack Developer](../../Actors/StackDeveloper/README.md) interacts with [Operations Manager](../../OperationsManager/README.md)
+The [Stack Developer](../../Actors/StackDeveloper/StackDeveloper.md) interacts with [Operations Manager](../../OperationsManager/OperationsManager.md)
 to create new Services that can be used in the cloud. This can include individual services
 as well as composite services. These services make up an application stack.
 
 # Actors
 
-* [Stack Developer](../../Actors/StackDeveloper/README.md)
+* [Stack Developer](../../Actors/StackDeveloper/StackDeveloper.md)
 
 # Activities
 

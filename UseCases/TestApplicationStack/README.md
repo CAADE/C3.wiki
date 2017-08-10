@@ -1,13 +1,13 @@
 # Test Application Stack
 
-The [Stack Developer](../../Actors/StackDeveloper/README.md) interacts with [Operations Manager](../../OperationsManager/README.md)
-and the [Application Manager](../../ApplicationManager/README.md) to test the application
+The [Stack Developer](../../Actors/StackDeveloper/StackDeveloper.md) interacts with [Operations Manager](../../OperationsManager/OperationsManager.md)
+and the [Application Manager](../../ApplicationManager/ApplicationManager.md) to test the application
 stack by creating an application with the application stack and running in the different
 environments.
 
 # Actors
 
-* [Stack Developer](../../Actors/StackDeveloper/README.md)
+* [Stack Developer](../../Actors/StackDeveloper/StackDeveloper.md)
 
 # Activities
 
@@ -21,6 +21,6 @@ environments.
 
 # Detail Scenarios
 
-* [Create Application](../../ApplicationManager/CreateApplication/README.md)
-* [Launch Application](../../ApplicationManager/LaunchApplication/README.md)
+* [Create Application](../../ApplicationManager/CreateApplication/CreateApplication.md)
+* [Launch Application](../../ApplicationManager/LaunchApplication/LaunchApplication.md)
 

@@ -6,7 +6,7 @@ It enables the developer to Use Application Stacks to rapidly develop, debug and
 
 ## Use Cases
 
-* [Deploy and Run Application](LaunchApplication/README.md)
+* [Deploy and Run Application](LaunchApplication/LaunchApplication.md)
 * Select Application Stack
 * Select Environment
 * Debug Application
@@ -20,7 +20,7 @@ It enables the developer to Use Application Stacks to rapidly develop, debug and
 
 ### Users 
 
-* [Application Developer](../Actors/ApplicationDeveloper/README.md)
+* [Application Developer](../Actors/ApplicationDeveloper/ApplicationDeveloper.md)
 
 ![Image](User Interaction.png)
 

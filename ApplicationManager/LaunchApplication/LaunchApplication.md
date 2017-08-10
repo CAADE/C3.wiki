@@ -7,11 +7,11 @@
 
 ### Users
 
-* Application Developer - See [examples](../../Actors/ApplicationDeveloper/README.md#launch-application)
+* Application Developer - See [examples](../../Actors/ApplicationDeveloper/ApplicationDeveloper.md#launch-application)
 
 ### Systems
 
-* [Application Manager](../README.md)
+* [Application Manager](../ApplicationManager.md)
 * [Application Orchestrator](../../ApplicationOrchestrator/README.md)
 * [Policy Manager](../../PolicyManager/README.md)
 * [Cloud Broker](../../CloudBroker/README.md)

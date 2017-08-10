@@ -1,14 +1,14 @@
 # Run Application
 
-The [Application Developer](../../Actors/ApplicationDeveloper/README.md) interacts with 
-[Application Manager](../../ApplicationManager/README.md) to launch an application in
+The [Application Developer](../../Actors/ApplicationDeveloper/ApplicationDeveloper.md) interacts with 
+[Application Manager](../../ApplicationManager/ApplicationDeveloper.md) to launch an application in
 a specific environment. Typical Environments that are available are Local Machine, Development,
 Test, and Production. But the system is not limited to these environments.
  
 
 # Actors
 
-* [Application Developer](../../Actors/ApplicationDeveloper/README.md)
+* [Application Developer](../../Actors/ApplicationDeveloper/ApplicationDeveloper.md)
 
 # Activities
 
@@ -21,7 +21,7 @@ Test, and Production. But the system is not limited to these environments.
 ![Image](Activities.png)
 
 # Detail Scenarios
-* [Create Application](../../ApplicationManager/CreateApplication/README.md)
+* [Create Application](../../ApplicationManager/CreateApplication/CreateApplication.md)
 * [Create Environment](../../OperationsManager/CreateEnvrinonment/README.md)
-* [Launch Application](../../ApplicationManager/LaunchApplication/README.md)
+* [Launch Application](../../ApplicationManager/LaunchApplication/LaunchApplication.md)
 

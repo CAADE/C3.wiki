@@ -1,11 +1,11 @@
 # Create Environment
-The [Operation Manager](../../Actors/OperationsManager/README.md) interacts with [OperationsManager](../../OperationsManager/README.md)
+The [Operation Manager](../../Actors/OperationsManager/OperationsManager.md) interacts with [OperationsManager](../../OperationsManager/OperationsManager.md)
 to create environments for the cloud. An Evnrionment allows for policies to be created
 for each evnrionment.
 
 # Actors
 
-* [Operations Manager](../../Actors/OperationsManager/README.md)
+* [Operations Manager](../../Actors/OperationsManager/OperationsManager.md)
 
 # Activities
 
@@ -15,5 +15,5 @@ for each evnrionment.
 
 # Detail Scenarios
 
-* [Create Environment](../../OperationsManager/README.md)
+* [Create Environment](../../OperationsManager/OperationsManager.md)
 

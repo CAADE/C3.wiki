@@ -12,8 +12,8 @@ does not have source code corresponding then it is checked for the latest update
 
 ### Users
 
-* [Application Developer](../../Actors/ApplicationDeveloper/README.md) - See command line [examples](../../Actors/ApplicationDeveloper/README.md#update-application)
+* [Application Developer](../../Actors/ApplicationDeveloper/ApplicationDeveloper.md) - See command line [examples](../../Actors/ApplicationDeveloper/ApplicationDeveloper.md#update-application)
 
 ### Systems
 
-* [Application Manager](../README.md)
+* [Application Manager](../ApplicationManager.md)

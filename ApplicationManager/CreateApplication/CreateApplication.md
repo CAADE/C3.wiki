@@ -9,8 +9,8 @@ of the project for the application.
 
 ### Users
 
-* [Application Developer](../../Actors/ApplicationDeveloper/README.md) - See command line [examples](../../Actors/ApplicationDeveloper/README.md#create-application)
+* [Application Developer](../../Actors/ApplicationDeveloper/ApplicationDeveloper.md) - See command line [examples](../../Actors/ApplicationDeveloper/ApplicationDeveloper.md#create-application)
 
 ### Systems
 
-* [Application Manager](../README.md)
+* [Application Manager](../ApplicationManager.md)

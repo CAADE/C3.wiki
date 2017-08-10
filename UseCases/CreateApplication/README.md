@@ -1,5 +1,5 @@
 # Create Application
-The [Application Developer](../../Actors/ApplicationDeveloper/README.md) interacts with [Artifact Repository](../../ArtifactRepository/README.md)
+The [Application Developer](../../Actors/ApplicationDeveloper/ApplicationDeveloper.md) interacts with [Artifact Repository](../../ArtifactRepository/README.md)
 to find out what application stack they want to use for a new Application. Once they
 have selected the application stack they give their application a name. When the Application is created
 a representation of the application is "downloaded" into the directory. This allows a developer to run
@@ -8,7 +8,7 @@ of files and directories.
 
 # Actors
 
-* [Application Developer](../../Actors/ApplicationDeveloper/README.md)
+* [Application Developer](../../Actors/ApplicationDeveloper/ApplicationDeveloper.md)
 
 # Activities
 
@@ -20,5 +20,5 @@ of files and directories.
 
 # Detail Scenarios
 
-* [Create Application](../../ApplicationManager/CreateApplication/README.md) - See detail information [here](../../Actors/ApplicationDeveloper/README.md#create-application)
+* [Create Application](../../ApplicationManager/CreateApplication/CreateApplication.md) - See detail information [here](../../Actors/ApplicationDeveloper/ApplicationDeveloper.md#create-application)
 

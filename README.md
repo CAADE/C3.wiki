@@ -7,13 +7,13 @@ components and sections.
 
 ## Users
 
- * [Application Developer](Actors/ApplicationDeveloper/README.md)
- * [Stack Developer](Actors/StackDeveloper/README.md)
+ * [Application Developer](Actors/ApplicationDeveloper/ApplicationDeveloper.md)
+ * [Stack Developer](Actors/StackDeveloper/StackDeveloper.md)
  * [Operations Engineer](Actors/OperationsManageer/README.md)
 
 ## High level Use Cases
 
-* [Create Application](UseCases/CreateApplication/README.md) - from application stack.
+* [Create Application](UseCases/CreateApplication/CreateApplication.md) - from application stack.
 * [Run Application](UseCases/RunApplication/README.md) - on multiple environments, includes debug and execute
 * [Deploy Application](UseCases/DeployApplication/README.md) - on multiple environments (Production, Test, etc...)
 * [Manage Application Stack](UseCases/ManageApplicationStack/README.md) - includes creation, modification and version control for multiple environments.
@@ -83,8 +83,8 @@ how these components work together to fulfill the high level use cases.
 
 ![Image](SummaryArchitecture.png)
 
-* [Application Analyzer](ApplicationAnalyzer/README.md) - Deep learning analytics for application optimization
-* [Application Manager](ApplicationManager/README.md) - Manage Applications (Creation, Launch, Destroy, etc...)
+* [Application Analyzer](ApplicationAnalyzer/ApplicationAnalyzer.md) - Deep learning analytics for application optimization
+* [Application Manager](ApplicationManager/ApplicationManager.md) - Manage Applications (Creation, Launch, Destroy, etc...)
 * [Application Orchestrator](ApplicationOrchestrator/README.md) - Orchestrate services to serve up an application
 * [Artifact Repository](ArtifactRepository/README.md) - Store images, Service Templates, Application Stacks, etc...
 * [Cloud Broker](CloudBroker/README.md) - Distribute and manage requests to multiple clouds

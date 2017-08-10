@@ -16,12 +16,12 @@ stacks on the resources in a coordinated manner.
 * [Data Coordinator](../DataCoordinator/README.md)
 * [Identity Manager](../IdentityManager/README.md)
 * Telemetry Bus SNAP
-* [Application Manager](../ApplicationManager/README.md)
-* [Application Analyzer](../ApplicationAnalyzer/README.md)
+* [Application Manager](../ApplicationManager/ApplicationManager.md)
+* [Application Analyzer](../ApplicationAnalyzer/ApplicationAnalyzer.md)
 
 ### Uses
 
-* [Launch Application](../ApplicationManager/LaunchApplication/README.md)
+* [Launch Application](../ApplicationManager/LaunchApplication/LaunchApplication.md)
 * [Rebalance Application]
 * [Get Application Analyzer]
 * [Check Health of Application]

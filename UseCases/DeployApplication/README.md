@@ -1,11 +1,11 @@
 # Deploy Application
-The [Application Developer](../../Actors/ApplicationDeveloper/README.md) interacts with [Artifact Repository](../../ArtifactRepository/README.md)
+The [Application Developer](../../Actors/ApplicationDeveloper/ApplicationDeveloper.md) interacts with [Artifact Repository](../../ArtifactRepository/README.md)
 to deploy an application that can be used by other application developers.
 ...
 
 # Actors
 
-* [Application Developer](../../Actors/ApplicationDeveloper/README.md)
+* [Application Developer](../../Actors/ApplicationDeveloper/ApplicationDeveloper.md)
 
 # Activities
 
@@ -16,5 +16,5 @@ to deploy an application that can be used by other application developers.
 
 # Detail Scenarios
 
-* [Publish Application](../../ApplicationManager/PublishApplication/README.md)
+* [Publish Application](../../ApplicationManager/PublishApplication/PublishApplication.md)
 

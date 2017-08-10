@@ -8,8 +8,8 @@ machine as the services or application are running in a specified environment.
 
 ### Users
 
-* [Application Developer](../../Actors/ApplicationDeveloper/README.md) - See command line [examples](../../Actors/ApplicationDeveloper/README.md#run-command)
+* [Application Developer](../../Actors/ApplicationDeveloper/ApplicationDeveloper.md) - See command line [examples](../../Actors/ApplicationDeveloper/ApplicationDeveloper.md#run-command)
 
 ### Systems
 
-* [Application Manager](../README.md)
+* [Application Manager](../ApplicationManager.md)
