@@ -1,6 +1,6 @@
 @startuml
 
-package UHC {
+package C3 {
     class MaintainPlan {
 
     }

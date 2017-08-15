@@ -1,29 +1,29 @@
-# UHC Architectural Overview
+# CCC Architectural Overview
 
 Cloud Aware Application Development Ecosystem is a reference architecture that 
 targets application developers that develop in the cloud. This reference architecture shows the use cases,
-and specs for implementing the UHC Architecture. The architecture is broken up into several different
+and specs for implementing the CCC Architecture. The architecture is broken up into several different
 components and sections.
 
 ## Users
 
- * [Application Developer](Actors/ApplicationDeveloper/ApplicationDeveloper.md)
- * [Stack Developer](Actors/StackDeveloper/StackDeveloper.md)
- * [Operations Engineer](Actors/OperationsManageer/README.md)
+ * [Application Developer](Actor-ApplicationDeveloper.md)
+ * [Stack Developer](Actors-StackDeveloper.md)
+ * [Operations Engineer](Actors-OperationsManageer.md)
 
 ## High level Use Cases
 
-* [Create Application](UseCases/CreateApplication/CreateApplication.md) - from application stack.
-* [Run Application](UseCases/RunApplication/README.md) - on multiple environments, includes debug and execute
-* [Deploy Application](UseCases/DeployApplication/README.md) - on multiple environments (Production, Test, etc...)
-* [Manage Application Stack](UseCases/ManageApplicationStack/README.md) - includes creation, modification and version control for multiple environments.
-* [Manage Service Template](UseCases/ManageServiceTemplate/README.md) - includes creation, modification and version control.
-* [Test Application Stack](UseCases/TestApplicationStack/README.md) - make sure the application stack is good in all environments
-* [Manage Infrastructure](UseCases/ManageInfrastructure/README.md) - connectivity to multiple clouds and single pane of glass for management.
-* [Create Policies](UseCases/CreatePolicies/README.md) - for Infrastructure and Applications running in the system
-* [Create Environments](UseCases/CreateEnvironments/README.md) - applications run in different environments including: Production, Test, Dev, etc...
+* [Create Application](UseCases-CreateApplication.md) - from application stack.
+* [Run Application](UseCases-RunApplication.md) - on multiple environments, includes debug and execute
+* [Deploy Application](UseCases-DeployApplication.md) - on multiple environments (Production, Test, etc...)
+* [Manage Application Stack](UseCases-ManageApplicationStack.md) - includes creation, modification and version control for multiple environments.
+* [Manage Service Template](UseCases-ManageServiceTemplate.md) - includes creation, modification and version control.
+* [Test Application Stack](UseCases-TestApplicationStack.md) - make sure the application stack is good in all environments
+* [Manage Infrastructure](UseCases-ManageInfrastructure.md) - connectivity to multiple clouds and single pane of glass for management.
+* [Create Policies](UseCases-CreatePolicies.md) - for Infrastructure and Applications running in the system
+* [Create Environments](UseCases-CreateEnvironments.md) - applications run in different environments including: Production, Test, Dev, etc...
 
-![Image](UseCases/HighLevelUseCases.png)
+![Image](./UseCases/UseCases.png)
 
 ## High Level Concepts
 * Application Stack - contains a reference to services that are required to make an Application. There can be different 
@@ -37,28 +37,28 @@ configurations of composite services basd on environments.
 * Envronment - A group of resources with policy that applications and services execute. Each Environment has unique 
 policies that govern the services and applications in the environment.
 
-![Image](HighLevelConcepts.png)
+![Image](./HighLevelConcepts.png)
 
 ### Environments and Applications
 
 Application Stacks and Services can have a definition for individual environments. This allows
 Application Developers to deploy applications to multiple environments.  In this example a simple 
 NodeJS Application Stack can be deployed into four different environments with different service
-topologies. Please look at Example for more [detailed examples](Examples/README.md) of a NodeJS application running in
+topologies. Please look at Example for more [detailed examples](Examples.md) of a NodeJS application running in
 multiple Environments.
 
 #### Local Environment 
 
 Only 3 containers or VMs are running this application in a VirtualBox
 on the local machine.
-![Image](ApplicationsEnvironmentsLocal.png)
+![Image](./ApplicationsEnvironmentsLocal.png)
 
 #### Development Environment 
 
 Now the Application is running in the Cloud and we have introduced a
 Working Node to handle some additional load and allow for scalability testing.
 
-![Image](ApplicationsEnvironmentsDevelopment.png)
+![Image](./ApplicationsEnvironmentsDevelopment.png)
 
 
 #### Test Environment
@@ -67,7 +67,7 @@ Now the developer wants to test his code on an environment that has more debuggi
 enough services to show the scalability and cloud awareness of his application.
 
 
-![Image](ApplicationsEnvironmentsTest.png)
+![Image](./ApplicationsEnvironmentsTest.png)
 
 #### Production Environment
 
@@ -75,30 +75,30 @@ Production Environment with High Availability Services to make sure we have QoS 
 SLAs that have been agreed to. Additional Services have been added and multiple instances of
 primary services are running.
 
-![Image](ApplicationsEnvironmentsProduction.png)
+![Image](./ApplicationsEnvironmentsProduction.png)
 
 ## High Level Architecture
-The UHC Architecture contains several subsystems and components. The following is a diagram on
+The CCC Architecture contains several subsystems and components. The following is a diagram on
 how these components work together to fulfill the high level use cases.
 
-![Image](SummaryArchitecture.png)
+![Image](./SummaryArchitecture.png)
 
-* [Application Analyzer](ApplicationAnalyzer/ApplicationAnalyzer.md) - Deep learning analytics for application optimization
-* [Application Manager](ApplicationManager/ApplicationManager.md) - Manage Applications (Creation, Launch, Destroy, etc...)
-* [Application Orchestrator](ApplicationOrchestrator/README.md) - Orchestrate services to serve up an application
-* [Artifact Repository](ArtifactRepository/README.md) - Store images, Service Templates, Application Stacks, etc...
-* [Cloud Broker](CloudBroker/README.md) - Distribute and manage requests to multiple clouds
-* [Data Coordinator](DataCoordinator/README.md) - Coordinate images, and data between clouds
-* [Environment Manager](EnvironmentManager/README.md) - Manage Envinronments for the system (Dev, Test, Production, etc...)
-* [Identity Manager](IdentityManager/README.md) - Manage identity of the user across multiple clouds
-* [Operations Manager](OperationsManager/overivew.md) - Operations Portal for managing Operations and Stack development. 
-* [Policy Manager](PolicyManager/README.md) - Manage Policies for execution of services and applications in the system
-* [Provision Engine](ProvisionEngine/README.md) - Provision services and application on resources from the cloud
-* SDI Cloud - Any Private SDI Cloud including VMWare, OpenStack, Nutantix, Containers, etc...
-* Public Cloud - Public Clouds including AWS, IBM Cloud, Google Cloud Engine, etc...
-* Telemetry SNAP - Telemety Bus from multiple clouds, services and application stacks.
+* [Application Analyzer](SubSystem-ApplicationAnalyzer.md) - Deep learning analytics for application optimization
+* [Application Manager](SubSystem-ApplicationManager.md) - Manage Applications (Creation, Launch, Destroy, etc...)
+* [Application Orchestrator](SubSystem-ApplicationOrchestrator.md) - Orchestrate services to serve up an application
+* [Artifact Repository](SubSystem-ArtifactRepository.md) - Store images, Service Templates, Application Stacks, etc...
+* [Cloud Broker](SubSystem-CloudBroker.md) - Distribute and manage requests to multiple clouds
+* [Data Coordinator](SubSystem-DataCoordinator.md) - Coordinate images, and data between clouds
+* [Environment Manager](SubSystem-EnvironmentManager.md) - Manage Envinronments for the system (Dev, Test, Production, etc...)
+* [Identity Manager](SubSystem-IdentityManager.md) - Manage identity of the user across multiple clouds
+* [Operations Manager](SubSystem-OperationsManager.md) - Operations Portal for managing Operations and Stack development. 
+* [Policy Manager](SubSystem-PolicyManager.md) - Manage Policies for execution of services and applications in the system
+* [Provision Engine](SubSystem-ProvisionEngine.md) - Provision services and application on resources from the cloud
+* [SDI Cloud](SubSystem-SDICloud.md) - Any Private SDI Cloud including VMWare, OpenStack, Nutantix, Containers, etc...
+* [Public Cloud](SubSystem-PublicCloud.md) - Public Clouds including AWS, IBM Cloud, Google Cloud Engine, etc...
+* [Telemetry SNAP](SubSystem-TelemetrySNAP.md) - Telemety Bus from multiple clouds, services and application stacks.
 
 ## Detail Architectural Diagram
 This shows the details of the subsystem's interactions
 
-![Image](TopLevelArchitecture.png)
+![Image](./TopLevelArchitecture.png)

@@ -1,9 +1,8 @@
-# Actors of UHC
+# Actors of C3
 
- * [Application Developer](ApplicationDeveloper/ApplicationDeveloper.md)
- * [Stack Developer](OperationsManager/OperationsManager.md)
- * [Operations Engineer](StackDeveloper/StackDeveloper.md)
+ * [Application Developer](Actor-ApplicationDeveloper.md)
+ * [Stack Developer](Actor-OperationsManager.md)
+ * [Operations Engineer](Actor-StackDeveloper.md)
  
-![Image](../UseCases/HighLevelUseCases.png) 
+![Image](./UseCases/UseCases.png) 
  
-

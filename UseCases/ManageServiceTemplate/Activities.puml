@@ -1,10 +1,9 @@
 @startuml
-|Stack Developer|
+|actorName|
 start
-|#aaffff|OperationsManager|
-:Create Service Template;
-:Modify Service Template;
-:Remove Service Template;
-|Stack Developer|
+|#ffffaa|common-cloud-core|
+:activity1;
+|actor2|
+:activity2;
 stop
 @enduml

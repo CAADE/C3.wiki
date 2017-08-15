@@ -1,0 +1,9 @@
+@startuml
+Actor "actorName" as A
+
+box "ManageEnvrinoments" #lightblue
+participant "common-cloud-core" as S
+A -> S : DeleteEnvrionment
+end box
+
+@enduml

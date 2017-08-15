@@ -1,11 +1,9 @@
 @startuml
-|Stack Developer|
+|actorName|
 start
-|#aaffff|ApplicationManager|
-:Create Application Stack;
-:Modify Application Stack;
-:Test the Application Stack;
-:Remove Application Stack;
-|Stack Developer|
+|#ffffaa|common-cloud-core|
+:activity1;
+|actor2|
+:activity2;
 stop
 @enduml

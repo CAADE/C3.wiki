@@ -4,7 +4,7 @@ package SNAP {
 
 }
 
-package UHC {
+package C3 {
     interface ArtifactRepository {
       Service createService()
     }

@@ -1,20 +1,9 @@
 @startuml
-|Operations Manager|
+|actorName|
 start
-|#ffffaa|OperationsManager|
-fork
-:Create Compute;
-:Modify Compute;
-:Remove Compute;
-fork again
-:Create Storage;
-:Modify Storage;
-:Remove Storage;
-fork again
-:Create Network;
-:Modify Network;
-:Remove Network;
-end fork
-|Operations Manager|
+|#ffffaa|common-cloud-core|
+:activity1;
+|actor2|
+:activity2;
 stop
 @enduml
