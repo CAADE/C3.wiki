@@ -1,3 +1,3 @@
-[Actors](Actors)
-[Use Cases](UseCases)
-[Systems](Solution)
+* [Actors](Actors)
+* [Use Cases](UseCases)
+* [Systems](Solution)
