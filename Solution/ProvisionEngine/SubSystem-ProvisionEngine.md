@@ -7,9 +7,9 @@ based on the Service Templates and the Application Stacks.
 
 ## Use Cases
 
-* [Start Service](Scenario-StartService.md)
-* [Kill Service](Scenario-KillService.md)
-* [Run Command with Service](Scenario-RunCommand.md)
+* [Start Service](Scenario-StartService)
+* [Kill Service](Scenario-KillService)
+* [Run Command with Service](Scenario-RunCommand)
 
 ![Image](./Solution/ProvisionEngine/UseCases.png)
 
@@ -18,12 +18,12 @@ based on the Service Templates and the Application Stacks.
 
 ### Users 
 
-* [Application Orchestrator](SubSystem-ApplicationOrchestrator.md)
+* [Application Orchestrator](SubSystem-ApplicationOrchestrator)
 
 ### Uses
 
-* [SDI Cloud](SubSystem-SDICloud.md)
-* [Identity Manager](SubSystem-IdentityManager.md)
+* [SDI Cloud](SubSystem-SDICloud)
+* [Identity Manager](SubSystem-IdentityManager)
 
 ## Interface
 

@@ -1,7 +1,7 @@
 # Create Policy Scenario
 
 ## Interactions
-[Operations Manager](Actory-OperationsManager.md) interacts with the Operations Manager to create Policies.
+[Operations Manager](Actory-OperationsManager) interacts with the Operations Manager to create Policies.
 This can be created via a web interface, or a yaml representation of the application stack.
 
 
@@ -9,8 +9,8 @@ This can be created via a web interface, or a yaml representation of the applica
 
 ### Users
 
-* [Operations Manager](Actor-OperationsManager.md) - See command line [examples](Actor-OperationsManager.md#create-policy)
+* [Operations Manager](Actor-OperationsManager) - See command line [examples](Actor-OperationsManager.md#create-policy)
 
 ### Systems
 
-* [Operations Manager](SubSystem-OperationsManager.md)
+* [Operations Manager](SubSystem-OperationsManager)

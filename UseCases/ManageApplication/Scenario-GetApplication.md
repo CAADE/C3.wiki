@@ -11,10 +11,10 @@ as a set of yaml or json files.
 
 ## Users
 
-* [Application Developer](Actor-ApplicationDeveloper.md)
+* [Application Developer](Actor-ApplicationDeveloper)
 
 ## Systems
 
-* [Application Manager](Subsystem-ApplicationManager.md)
+* [Application Manager](Subsystem-ApplicationManager)
 
 

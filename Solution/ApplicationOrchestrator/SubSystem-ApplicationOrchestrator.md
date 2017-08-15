@@ -11,17 +11,17 @@ stacks on the resources in a coordinated manner.
 
 ### Users 
 
-* [Cloud Broker](SubSystem-CloudBroker.md)
-* [Provision Engine](SubSystem-ProvisionEngine.md)
-* [Data Coordinator](SubSystem-DataCoordinator.md)
-* [Identity Manager](SubSystem-IdentityManager.md)
+* [Cloud Broker](SubSystem-CloudBroker)
+* [Provision Engine](SubSystem-ProvisionEngine)
+* [Data Coordinator](SubSystem-DataCoordinator)
+* [Identity Manager](SubSystem-IdentityManager)
 * Telemetry Bus SNAP
-* [Application Manager](SubSystem-ApplicationManager.md)
-* [Application Analyzer](SubSystem-ApplicationAnalyzer.md)
+* [Application Manager](SubSystem-ApplicationManager)
+* [Application Analyzer](SubSystem-ApplicationAnalyzer)
 
 ### Uses
 
-* [Launch Application](Scenario-LaunchApplication.md)
+* [Launch Application](Scenario-LaunchApplication)
 * [Rebalance Application]
 * [Get Application Analyzer]
 * [Check Health of Application]

@@ -15,13 +15,13 @@ Including VMWare, Containers, OpenStack, AWS, Google Cloud, etc...
 
 ### Users 
 
-* [User](User.md)
+* [User](User)
 
 ![Image](./Solution/CloudBroker/UserInteraction.png)
 
 ### Uses
 
-* [SubSystem](./Solution/CloudBroker/SubSystem-CloudBroker.md)
+* [SubSystem](./Solution/CloudBroker/SubSystem-CloudBroker)
 * 
 
 ## Interface

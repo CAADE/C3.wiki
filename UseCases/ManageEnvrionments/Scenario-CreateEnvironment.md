@@ -4,8 +4,8 @@
 
 ### Users
 
-* [Operations Manager](Actor-OperationsManager.md) - See [examples](Actor-OperationsManager.md#create-environment)
+* [Operations Manager](Actor-OperationsManager) - See [examples](Actor-OperationsManager.md#create-environment)
 
 ### Systems
 
-* [Operations Manager](SubSystem-OperationsManager.md)
+* [Operations Manager](SubSystem-OperationsManager)

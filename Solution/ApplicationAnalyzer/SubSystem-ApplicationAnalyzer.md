@@ -14,13 +14,13 @@ their services and resources they run and consume to optimize the execution land
 
 ### Users 
 
-* [User](User.md)
+* [User](User)
 
 ![Image](./Solution/ApplicationAnalyzer/UserInteraction.png)
 
 ### Uses
 
-* [SubSystem](./Solution/ApplicationAnalyzer/SubSystem-ApplicationAnalyzer.md)
+* [SubSystem](./Solution/ApplicationAnalyzer/SubSystem-ApplicationAnalyzer)
 * 
 
 ## Interface

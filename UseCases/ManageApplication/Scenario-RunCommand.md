@@ -8,9 +8,9 @@ machine as the services or application are running in a specified environment.
 
 ## Users
 
-* [Application Developer](Actor-ApplicationDeveloper.md)
+* [Application Developer](Actor-ApplicationDeveloper)
 
 ## Systems
 
-* [Application Manager] (SubSystem-ApplicationManager.md)
+* [Application Manager] (SubSystem-ApplicationManager)
 

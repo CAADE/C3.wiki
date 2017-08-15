@@ -9,8 +9,8 @@ file if needed.
 
 ### Users
 
-* [Application Developer](Actor-ApplicationDeveloper.md) - See command line [examples](Actor-ApplicationDeveloper.md#deploy-application)
+* [Application Developer](Actor-ApplicationDeveloper) - See command line [examples](Actor-ApplicationDeveloper.md#deploy-application)
 
 ### Systems
 
-* [Artifact Repository](SubSystem-ArtifactRepository.md)
+* [Artifact Repository](SubSystem-ArtifactRepository)

@@ -4,11 +4,11 @@ Service Templates, Application Stacks, Evnrionments and policies reguarding thos
 This is the main interface for the C3 Operator.
 
 ## Use Cases
-* [Create Environment](Scenario-CreateEnvrinonment.md)
-* [Create Application Stack](Scenario-CreateApplicationStack/README.md)
+* [Create Environment](Scenario-CreateEnvrinonment)
+* [Create Application Stack](Scenario-CreateApplicationStack/README)
 * Create Service Template
 * Modify Service Template
-* [Modify Application Stack](Scenario-UpdateApplicationStack/README.md)
+* [Modify Application Stack](Scenario-UpdateApplicationStack/README)
 * Test Service Template
 * Test Application Stack
 * Manage Artifact Repository
@@ -20,13 +20,13 @@ This is the main interface for the C3 Operator.
 
 ## Actors
 Users 
-* [Operations Manager](Actor-OperationsManager.md)
+* [Operations Manager](Actor-OperationsManager)
 
 Uses
-* [Policy Manager](SubSystem-PolicyManager.md)
-* [Environment Manager](SubSystem-EnvironmentManager.md)
-* [Provision Engine](SubSystem-ProvisionEngine.md)
-* [Artifact Repository](SubSystem-ArtifactRepository.md)
+* [Policy Manager](SubSystem-PolicyManager)
+* [Environment Manager](SubSystem-EnvironmentManager)
+* [Provision Engine](SubSystem-ProvisionEngine)
+* [Artifact Repository](SubSystem-ArtifactRepository)
 
 ## Interface
 * CLI

@@ -15,13 +15,13 @@ and disaster recovery based on the policies of C3. Examples include making sure 
 
 ### Users 
 
-* [User](User.md)
+* [User](User)
 
 ![Image](./Solution/DataCoordinator/UserInteraction.png)
 
 ### Uses
 
-* [SubSystem](./Solution/DataCoordinator/SubSystem-DataCoordinator.md)
+* [SubSystem](./Solution/DataCoordinator/SubSystem-DataCoordinator)
 * 
 
 ## Interface

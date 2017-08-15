@@ -16,13 +16,13 @@ they want it running on.
 
 ### Users 
 
-* [User](User.md)
+* [User](User)
 
 ![Image](./Solution/EnvironmentManager/UserInteraction.png)
 
 ### Uses
 
-* [SubSystem](./Solution/EnvironmentManager/SubSystem-EnvironmentManager.md)
+* [SubSystem](./Solution/EnvironmentManager/SubSystem-EnvironmentManager)
 * 
 
 ## Interface

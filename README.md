@@ -7,21 +7,21 @@ components and sections.
 
 ## Users
 
- * [Application Developer](Actor-ApplicationDeveloper.md)
- * [Stack Developer](Actors-StackDeveloper.md)
- * [Operations Engineer](Actors-OperationsManageer.md)
+ * [Application Developer](Actor-ApplicationDeveloper)
+ * [Stack Developer](Actors-StackDeveloper)
+ * [Operations Engineer](Actors-OperationsManageer)
 
 ## High level Use Cases
 
-* [Create Application](UseCases-CreateApplication.md) - from application stack.
-* [Run Application](UseCases-RunApplication.md) - on multiple environments, includes debug and execute
-* [Deploy Application](UseCases-DeployApplication.md) - on multiple environments (Production, Test, etc...)
-* [Manage Application Stack](UseCases-ManageApplicationStack.md) - includes creation, modification and version control for multiple environments.
-* [Manage Service Template](UseCases-ManageServiceTemplate.md) - includes creation, modification and version control.
-* [Test Application Stack](UseCases-TestApplicationStack.md) - make sure the application stack is good in all environments
-* [Manage Infrastructure](UseCases-ManageInfrastructure.md) - connectivity to multiple clouds and single pane of glass for management.
-* [Create Policies](UseCases-CreatePolicies.md) - for Infrastructure and Applications running in the system
-* [Create Environments](UseCases-CreateEnvironments.md) - applications run in different environments including: Production, Test, Dev, etc...
+* [Create Application](UseCases-CreateApplication) - from application stack.
+* [Run Application](UseCases-RunApplication) - on multiple environments, includes debug and execute
+* [Deploy Application](UseCases-DeployApplication) - on multiple environments (Production, Test, etc...)
+* [Manage Application Stack](UseCases-ManageApplicationStack) - includes creation, modification and version control for multiple environments.
+* [Manage Service Template](UseCases-ManageServiceTemplate) - includes creation, modification and version control.
+* [Test Application Stack](UseCases-TestApplicationStack) - make sure the application stack is good in all environments
+* [Manage Infrastructure](UseCases-ManageInfrastructure) - connectivity to multiple clouds and single pane of glass for management.
+* [Create Policies](UseCases-CreatePolicies) - for Infrastructure and Applications running in the system
+* [Create Environments](UseCases-CreateEnvironments) - applications run in different environments including: Production, Test, Dev, etc...
 
 ![Image](./UseCases/UseCases.png)
 
@@ -44,7 +44,7 @@ policies that govern the services and applications in the environment.
 Application Stacks and Services can have a definition for individual environments. This allows
 Application Developers to deploy applications to multiple environments.  In this example a simple 
 NodeJS Application Stack can be deployed into four different environments with different service
-topologies. Please look at Example for more [detailed examples](Examples.md) of a NodeJS application running in
+topologies. Please look at Example for more [detailed examples](Examples) of a NodeJS application running in
 multiple Environments.
 
 #### Local Environment 
@@ -83,20 +83,20 @@ how these components work together to fulfill the high level use cases.
 
 ![Image](./SummaryArchitecture.png)
 
-* [Application Analyzer](SubSystem-ApplicationAnalyzer.md) - Deep learning analytics for application optimization
-* [Application Manager](SubSystem-ApplicationManager.md) - Manage Applications (Creation, Launch, Destroy, etc...)
-* [Application Orchestrator](SubSystem-ApplicationOrchestrator.md) - Orchestrate services to serve up an application
-* [Artifact Repository](SubSystem-ArtifactRepository.md) - Store images, Service Templates, Application Stacks, etc...
-* [Cloud Broker](SubSystem-CloudBroker.md) - Distribute and manage requests to multiple clouds
-* [Data Coordinator](SubSystem-DataCoordinator.md) - Coordinate images, and data between clouds
-* [Environment Manager](SubSystem-EnvironmentManager.md) - Manage Envinronments for the system (Dev, Test, Production, etc...)
-* [Identity Manager](SubSystem-IdentityManager.md) - Manage identity of the user across multiple clouds
-* [Operations Manager](SubSystem-OperationsManager.md) - Operations Portal for managing Operations and Stack development. 
-* [Policy Manager](SubSystem-PolicyManager.md) - Manage Policies for execution of services and applications in the system
-* [Provision Engine](SubSystem-ProvisionEngine.md) - Provision services and application on resources from the cloud
-* [SDI Cloud](SubSystem-SDICloud.md) - Any Private SDI Cloud including VMWare, OpenStack, Nutantix, Containers, etc...
-* [Public Cloud](SubSystem-PublicCloud.md) - Public Clouds including AWS, IBM Cloud, Google Cloud Engine, etc...
-* [Telemetry SNAP](SubSystem-TelemetrySNAP.md) - Telemety Bus from multiple clouds, services and application stacks.
+* [Application Analyzer](SubSystem-ApplicationAnalyzer) - Deep learning analytics for application optimization
+* [Application Manager](SubSystem-ApplicationManager) - Manage Applications (Creation, Launch, Destroy, etc...)
+* [Application Orchestrator](SubSystem-ApplicationOrchestrator) - Orchestrate services to serve up an application
+* [Artifact Repository](SubSystem-ArtifactRepository) - Store images, Service Templates, Application Stacks, etc...
+* [Cloud Broker](SubSystem-CloudBroker) - Distribute and manage requests to multiple clouds
+* [Data Coordinator](SubSystem-DataCoordinator) - Coordinate images, and data between clouds
+* [Environment Manager](SubSystem-EnvironmentManager) - Manage Envinronments for the system (Dev, Test, Production, etc...)
+* [Identity Manager](SubSystem-IdentityManager) - Manage identity of the user across multiple clouds
+* [Operations Manager](SubSystem-OperationsManager) - Operations Portal for managing Operations and Stack development. 
+* [Policy Manager](SubSystem-PolicyManager) - Manage Policies for execution of services and applications in the system
+* [Provision Engine](SubSystem-ProvisionEngine) - Provision services and application on resources from the cloud
+* [SDI Cloud](SubSystem-SDICloud) - Any Private SDI Cloud including VMWare, OpenStack, Nutantix, Containers, etc...
+* [Public Cloud](SubSystem-PublicCloud) - Public Clouds including AWS, IBM Cloud, Google Cloud Engine, etc...
+* [Telemetry SNAP](SubSystem-TelemetrySNAP) - Telemety Bus from multiple clouds, services and application stacks.
 
 ## Detail Architectural Diagram
 This shows the details of the subsystem's interactions

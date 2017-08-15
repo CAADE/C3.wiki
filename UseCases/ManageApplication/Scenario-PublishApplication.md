@@ -1,5 +1,5 @@
 # Scenario PublishApplication
-An [Application Developer](Actor-ApplicationDeveloper.md) publishes the application 
+An [Application Developer](Actor-ApplicationDeveloper) publishes the application 
 to the Artifact Repository. This allows others to use the application. For production runs
 or to clone and mirror for their own new application.
 
@@ -7,9 +7,9 @@ or to clone and mirror for their own new application.
 
 ## Users
 
-* [Application Developer](Actor-ApplicationDeveloper.md)
+* [Application Developer](Actor-ApplicationDeveloper)
 
 
 ## Systems
 
-* [Artifact Repository](SubSystem-ArtifactRepository.md)
+* [Artifact Repository](SubSystem-ArtifactRepository)

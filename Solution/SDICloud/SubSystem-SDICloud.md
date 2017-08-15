@@ -12,13 +12,13 @@ SDICloud is a subsystem of common-cloud-core ...
 
 ### Users 
 
-* [User](User.md)
+* [User](User)
 
 ![Image](./Solution/SDICloud/UserInteraction.png)
 
 ### Uses
 
-* [SubSystem](./Solution/SDICloud/SubSystem-SDICloud.md)
+* [SubSystem](./Solution/SDICloud/SubSystem-SDICloud)
 * 
 
 ## Interface

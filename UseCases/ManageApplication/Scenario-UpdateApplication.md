@@ -12,8 +12,8 @@ does not have source code corresponding then it is checked for the latest update
 
 ### Users
 
-* [Application Developer](Actor-ApplicationDeveloper.md) - See command line [examples](Actor-ApplicationDeveloper.md#update-application)
+* [Application Developer](Actor-ApplicationDeveloper) - See command line [examples](Actor-ApplicationDeveloper.md#update-application)
 
 ### Systems
 
-* [Application Manager](SubSystem-ApplicationManager.md)
+* [Application Manager](SubSystem-ApplicationManager)

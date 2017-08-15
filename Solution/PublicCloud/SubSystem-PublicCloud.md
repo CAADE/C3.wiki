@@ -12,13 +12,13 @@ PublicCloud is a subsystem of common-cloud-core ...
 
 ### Users 
 
-* [User](User.md)
+* [User](User)
 
 ![Image](./Solution/PublicCloud/UserInteraction.png)
 
 ### Uses
 
-* [SubSystem](./Solution/PublicCloud/SubSystem-PublicCloud.md)
+* [SubSystem](./Solution/PublicCloud/SubSystem-PublicCloud)
 * 
 
 ## Interface

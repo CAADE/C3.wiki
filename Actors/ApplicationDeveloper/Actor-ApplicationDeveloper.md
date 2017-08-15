@@ -27,20 +27,20 @@ TBD
 
 Examples on how to use C3
 
-### [Create Application](Scenario-CreateApplication.md)
+### [Create Application](Scenario-CreateApplication)
 
 ```
 # C3 app create <Application Name> --stack=<Application Stack>  # creates a new application from selected stack
 ```
 
-### [Get an Application](Scenario-GetApplication.md)
+### [Get an Application](Scenario-GetApplication)
 Allow the developer to attach an existing application to a project.
 Great if they want to share an application or re-attach an application to a project.
 ```
 # C3 app clone <Application Name> [--version=<Application Version>]
 ```
 
-### <a id="launch-application"></a>[Launch an Application in an environment](Scenario-LaunchApplication.md)
+### <a id="launch-application"></a>[Launch an Application in an environment](Scenario-LaunchApplication)
 
 This command should make sure that the application is up. If the application is already up
 then it should just return that it is up. If it is not up yet then it should launch the application.
@@ -64,7 +64,7 @@ This behavior should be consistent across all of the environments.
 # C3 up worker --env=test   # Launch the nodejs worker service in the test environment
 ```
 
-### <a id="update-application"></a>[Update an application](Scenario-UpdateApplication.md)
+### <a id="update-application"></a>[Update an application](Scenario-UpdateApplication)
 When developers are working they need to update the application with new source code.
 This could include any or all of the services in the application. The developer should be able
 to update all of the services, one service and any number of services. The source code at the
@@ -89,9 +89,9 @@ service and the service is told to update. This could mean restart or just updat
 # C3 upgrade mongo --env=test   # in the test environment
 # C3 upgrade mongo --version=3.2.0   # upgrade to specific version
 ```
-The [Operations Engineer](Actor-OperationsManager.md) is responsible for naming and creating environments.
+The [Operations Engineer](Actor-OperationsManager) is responsible for naming and creating environments.
 
-### <a id="run-command"></a>[Run a Command](Scenario-RunCommand.md)
+### <a id="run-command"></a>[Run a Command](Scenario-RunCommand)
 Running a command might not seem like it makes sense in the case of an application, but there are several times when
 a developer will want to test, or control their application while they are developing it. All commands are run in the
 same security context and environment as the application is currently running or you can specify. You can also specify

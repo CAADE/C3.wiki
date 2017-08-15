@@ -22,15 +22,15 @@ These artifacts include ApplicationStacks, ServiceStacks, and Environments.
 
 ### Users 
 
- * [Application Orchestrator](SubSystem-ApplicationOrchestrator.md)
- * [Operations Manager](SubSystem-OperationsManager.md)
- * [Application Manager](SubSystem-ApplicationManager.md)
+ * [Application Orchestrator](SubSystem-ApplicationOrchestrator)
+ * [Operations Manager](SubSystem-OperationsManager)
+ * [Application Manager](SubSystem-ApplicationManager)
 
 ### Uses
 
-* [Cloud Broker](SubSystem-CloudBroker.md)
-* [Provision Engine](SubSystem-ProvisionEngine.md)
-* [Data Coordinator](SubSystem-DataCoordinator.md)
+* [Cloud Broker](SubSystem-CloudBroker)
+* [Provision Engine](SubSystem-ProvisionEngine)
+* [Data Coordinator](SubSystem-DataCoordinator)
 
 ## Interface
 

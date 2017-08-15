@@ -1,8 +1,8 @@
 # Actors of C3
 
- * [Application Developer](Actor-ApplicationDeveloper.md)
- * [Stack Developer](Actor-OperationsManager.md)
- * [Operations Engineer](Actor-StackDeveloper.md)
+ * [Application Developer](Actor-ApplicationDeveloper)
+ * [Stack Developer](Actor-OperationsManager)
+ * [Operations Engineer](Actor-StackDeveloper)
  
 ![Image](./UseCases/UseCases.png) 
  

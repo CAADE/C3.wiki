@@ -12,13 +12,13 @@ TelemetrySNAP is a subsystem of common-cloud-core ...
 
 ### Users 
 
-* [User](User.md)
+* [User](User)
 
 ![Image](./Solution/TelemetrySNAP/UserInteraction.png)
 
 ### Uses
 
-* [SubSystem](./Solution/TelemetrySNAP/SubSystem-TelemetrySNAP.md)
+* [SubSystem](./Solution/TelemetrySNAP/SubSystem-TelemetrySNAP)
 * 
 
 ## Interface

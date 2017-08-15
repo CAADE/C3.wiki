@@ -6,12 +6,12 @@ It enables the developer to Use Application Stacks to rapidly develop, debug and
 
 ## Use Cases
 
-* [Deploy and Run Application](Scenario-LaunchApplication.md)
+* [Deploy and Run Application](Scenario-LaunchApplication)
 * Select Application Stack
 * Select Environment
 * Debug Application
-* [Create Application Stack](Scenario-CreateApplicationStack.md)
-* [Modify Application Stack](Scenario-UpdateApplicationStack.md)
+* [Create Application Stack](Scenario-CreateApplicationStack)
+* [Modify Application Stack](Scenario-UpdateApplicationStack)
 * Remove Application Stack
 
 ![Image](./Actors/OperationsManager/UseCases.png)
@@ -20,16 +20,16 @@ It enables the developer to Use Application Stacks to rapidly develop, debug and
 
 ### Users 
 
-* [Application Developer](Actors-ApplicationDeveloper.md)
+* [Application Developer](Actors-ApplicationDeveloper)
 
 ![Image](./Solution/ApplicationManager/UserInteraction.png)
 
 ### Uses
 
-* [Policy Manager](SubSystem-PolicyManager.md)
-* [Environment Manager](SubSystem-EnvironmentManager.md)
-* [Application Orchestrator](SubSystem-ApplicationOrchestrator.md)
-* [Artifact Repository](SubSystem-ArtifactRepository.md)
+* [Policy Manager](SubSystem-PolicyManager)
+* [Environment Manager](SubSystem-EnvironmentManager)
+* [Application Orchestrator](SubSystem-ApplicationOrchestrator)
+* [Artifact Repository](SubSystem-ArtifactRepository)
 
 ## Interface
 

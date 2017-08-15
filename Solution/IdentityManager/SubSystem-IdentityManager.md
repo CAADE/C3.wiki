@@ -8,8 +8,8 @@ Clouds that have different authentication and authorization.
 
 ### Users
 
-* [Operations Manager](Actor-OperationsManager.md)
-* [Application Developer](Actor-ApplicationDeveloper.md)
+* [Operations Manager](Actor-OperationsManager)
+* [Application Developer](Actor-ApplicationDeveloper)
 
 ## Use Cases
 
@@ -21,13 +21,13 @@ Clouds that have different authentication and authorization.
 
 ### Users 
 
-* [User](User.md)
+* [User](User)
 
 ![Image](./Solution/IdentityManager/UserInteraction.png)
 
 ### Uses
 
-* [SubSystem](./Solution/IdentityManager/SubSystem-IdentityManager.md)
+* [SubSystem](./Solution/IdentityManager/SubSystem-IdentityManager)
 * 
 
 ## Interface

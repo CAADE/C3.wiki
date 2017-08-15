@@ -7,13 +7,13 @@ _Description_
 
 ## Users
 
-* [Application Developer](Actor-ApplicationDeveloper.md)
+* [Application Developer](Actor-ApplicationDeveloper)
 
 
 ## Systems
 
-* [Application Manager](Subsystem-ApplicationManager.md)
-* [Application Orchestrator](Subsystem-ApplicationOrchestrator.md)
-* [Policy Manager](Subsystem-PolicyManager.md)
-* [Provision Engine](Subsystem-ProvisionEngine.md)
-* [Data Coordinator](Subsystem-DataCoordinator.md)
+* [Application Manager](Subsystem-ApplicationManager)
+* [Application Orchestrator](Subsystem-ApplicationOrchestrator)
+* [Policy Manager](Subsystem-PolicyManager)
+* [Provision Engine](Subsystem-ProvisionEngine)
+* [Data Coordinator](Subsystem-DataCoordinator)

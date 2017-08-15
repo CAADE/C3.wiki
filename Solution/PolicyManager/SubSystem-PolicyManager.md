@@ -15,13 +15,13 @@ and Service Level Agreements for applications in environments for specific tenen
 
 ### Users 
 
-* [User](User.md)
+* [User](User)
 
 ![Image](./Solution/PolicyManager/UserInteraction.png)
 
 ### Uses
 
-* [SubSystem](./Solution/PolicyManager/SubSystem-PolicyManager.md)
+* [SubSystem](./Solution/PolicyManager/SubSystem-PolicyManager)
 * 
 
 ## Interface
