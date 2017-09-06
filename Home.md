@@ -5,6 +5,7 @@ targets application developers that develop in the cloud. This reference archite
 and specs for implementing the CCC Architecture. The architecture is broken up into several different
 components and sections.
 
+An introductory video that gives a brief overview of [Common Cloud Core](https://youtu.be/0s_tC5ZEWM4). There is also a Prezi available [here](https://prezi.com/view/k9fnujGd0nwqTdgYAspD/)
 ## Users
 
  * [Application Developer](Actor-ApplicationDeveloper)
