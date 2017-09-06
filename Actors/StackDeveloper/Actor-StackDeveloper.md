@@ -3,7 +3,7 @@ The Stack Developer is responsible for developing Application Stack and Service 
 
 ## Use Cases
 
-![Image](./Actor/StackDeveloper/UseCases.png)
+![Image](./Actors/StackDeveloper/UseCases.png)
 
 * [Create Application Stack](#create-application-stack)
 * Modify Application Stack
@@ -21,7 +21,7 @@ The Stack Developer is responsible for developing Application Stack and Service 
 
 ### Primary Workflow
 
-![Image](./Actor/StackDeveloper/Workflow.png)
+![Image](./Actors/StackDeveloper/Workflow.png)
 
 This represents a typical workflow of the stack developer. Not all steps in the workflow need 
 to be taken in order. This just represents a typical workflow.

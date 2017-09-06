@@ -9,7 +9,7 @@ components and sections.
 
  * [Application Developer](Actor-ApplicationDeveloper)
  * [Stack Developer](Actors-StackDeveloper)
- * [Operations Engineer](Actors-OperationsManageer)
+ * [Operations Engineer](Actors-OperationsManager)
 
 ## High level Use Cases
 

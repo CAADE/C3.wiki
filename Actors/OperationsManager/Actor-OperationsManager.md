@@ -13,11 +13,11 @@ This includes the creation and management of environments, users, and connectivi
 * [Manage Clouds](#mange-clouds)
 * [Map Cloud Resources](#map-resources-to-cloud)
 
-![Image](./Actor/OperationsManager/UseCases.png)
+![Image](./Actors/OperationsManager/UseCases.png)
 
 ### Typical Workflow
 
-![Image](./Actor/OperationsManager/Workflow.png)
+![Image](./Actors/OperationsManager/Workflow.png)
 
 ## User Interface
 
