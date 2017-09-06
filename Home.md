@@ -8,8 +8,8 @@ components and sections.
 ## Users
 
  * [Application Developer](Actor-ApplicationDeveloper)
- * [Stack Developer](Actors-StackDeveloper)
- * [Operations Engineer](Actors-OperationsManager)
+ * [Stack Developer](Actor-StackDeveloper)
+ * [Operations Engineer](Actor-OperationsManager)
 
 ## High level Use Cases
 

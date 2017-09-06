@@ -20,7 +20,7 @@ It enables the developer to Use Application Stacks to rapidly develop, debug and
 
 ### Users 
 
-* [Application Developer](Actors-ApplicationDeveloper)
+* [Application Developer](Actor-ApplicationDeveloper)
 
 ![Image](./Solution/ApplicationManager/UserInteraction.png)
 
