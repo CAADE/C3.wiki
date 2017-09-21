@@ -24,7 +24,7 @@ An introductory video that gives a brief overview of [Common Cloud Core](https:/
 * [Create Policies](UseCases-CreatePolicies) - for Infrastructure and Applications running in the system
 * [Create Environments](UseCases-CreateEnvironments) - applications run in different environments including: Production, Test, Dev, etc...
 
-![Image](/UseCases/UseCases.png)
+![Image](UseCases/UseCases.png)
 
 ## High Level Concepts
 * Application Stack - contains a reference to services that are required to make an Application. There can be different 
