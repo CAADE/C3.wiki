@@ -24,7 +24,7 @@ An introductory video that gives a brief overview of [Common Cloud Core](https:/
 * [Create Policies](UseCases-CreatePolicies) - for Infrastructure and Applications running in the system
 * [Create Environments](UseCases-CreateEnvironments) - applications run in different environments including: Production, Test, Dev, etc...
 
-![Image](./UseCases/UseCases.png)
+![Image](UseCases/UseCases.png)
 
 ## High Level Concepts
 * Application Stack - contains a reference to services that are required to make an Application. There can be different 
@@ -38,7 +38,7 @@ configurations of composite services basd on environments.
 * Envronment - A group of resources with policy that applications and services execute. Each Environment has unique 
 policies that govern the services and applications in the environment.
 
-![Image](./HighLevelConcepts.png)
+![Image](HighLevelConcepts.png)
 
 ### Environments and Applications
 
@@ -52,14 +52,14 @@ multiple Environments.
 
 Only 3 containers or VMs are running this application in a VirtualBox
 on the local machine.
-![Image](./ApplicationsEnvironmentsLocal.png)
+![Image](ApplicationsEnvironmentsLocal.png)
 
 #### Development Environment 
 
 Now the Application is running in the Cloud and we have introduced a
 Working Node to handle some additional load and allow for scalability testing.
 
-![Image](./ApplicationsEnvironmentsDevelopment.png)
+![Image](ApplicationsEnvironmentsDevelopment.png)
 
 
 #### Test Environment
@@ -68,7 +68,7 @@ Now the developer wants to test his code on an environment that has more debuggi
 enough services to show the scalability and cloud awareness of his application.
 
 
-![Image](./ApplicationsEnvironmentsTest.png)
+![Image](ApplicationsEnvironmentsTest.png)
 
 #### Production Environment
 
@@ -76,13 +76,13 @@ Production Environment with High Availability Services to make sure we have QoS 
 SLAs that have been agreed to. Additional Services have been added and multiple instances of
 primary services are running.
 
-![Image](./ApplicationsEnvironmentsProduction.png)
+![Image](ApplicationsEnvironmentsProduction.png)
 
 ## High Level Architecture
 The CCC Architecture contains several subsystems and components. The following is a diagram on
 how these components work together to fulfill the high level use cases.
 
-![Image](./SummaryArchitecture.png)
+![Image](SummaryArchitecture.png)
 
 * [Application Analyzer](SubSystem-ApplicationAnalyzer) - Deep learning analytics for application optimization
 * [Application Manager](SubSystem-ApplicationManager) - Manage Applications (Creation, Launch, Destroy, etc...)
@@ -102,4 +102,4 @@ how these components work together to fulfill the high level use cases.
 ## Detail Architectural Diagram
 This shows the details of the subsystem's interactions
 
-![Image](./TopLevelArchitecture.png)
+![Image](TopLevelArchitecture.png)
