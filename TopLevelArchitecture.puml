@@ -1,7 +1,5 @@
 @startuml
 
-@startuml
-
 skinparam packageStyle rect
 
 package C3 {
