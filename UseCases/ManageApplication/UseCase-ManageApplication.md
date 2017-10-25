@@ -1,10 +1,9 @@
-# CreateApplication
-
-_Description_
+[Application Developers](Actor-ApplicationDeveloper) manage applications in the cloud. There are
+several things that can happen to applications as described in the Scenarios below.
 
 ## Actors
 
-* _Actors_
+* [Application Developer](Actor-ApplicationDeveloper)
 
 ## Activities
 
@@ -14,10 +13,17 @@ _Description_
 
 ## Detail Scenarios
 
-* _Scenarios_
+* [Create Application](Scenario-CreateApplication)
+* [Debug Application](Scenario-DebugApplication)
+* [Deploy Application](Scenario-DeployApplication)
+* [Get Application](Scenario-GetApplication)
+* [Launch Application](Scenario-LaunchApplication)
+* [Publish Application](Scenario-PublishApplication)
+* [Run Command](Scenario-RunCommand)
+* [Update Application](Scenario-UpdateApplication)
 
 ## Systems Involved
 
-* _Systems_
+* [Application Manager](SubSystem-ApplicationManager)
 
 

@@ -1,7 +1,5 @@
-# Scenario DeployApplication
-
 ## Interactions
-Application Developer interacts with the Artifact Repository to deploy and application
+[Application Developer](Actor-ApplicationDeveloper) interacts with the Artifact Repository to deploy and application
 that other people can then use in the cloud. The Application can take a configuration
 file if needed.
 

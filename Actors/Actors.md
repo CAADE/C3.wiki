@@ -1,8 +1,8 @@
-# Actors of C3
+# Actors of Common Cloud Core (C3)
 
  * [Application Developer](Actor-ApplicationDeveloper)
- * [Stack Developer](Actor-OperationsManager)
- * [Operations Engineer](Actor-StackDeveloper)
+ * [Operations Engineers](Actor-OperationsManager)
+ * [Stack Developer](Actor-StackDeveloper)
  
 ![Image](./UseCases/UseCases.png) 
  

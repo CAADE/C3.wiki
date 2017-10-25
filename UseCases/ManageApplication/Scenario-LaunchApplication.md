@@ -1,6 +1,6 @@
 # Scenario LaunchApplication
 
-_Description_
+The Developer launches the application in the cloud in a specific environment.
 
 ![Image](./UseCases/ManageApplication/LaunchApplication.png)
 

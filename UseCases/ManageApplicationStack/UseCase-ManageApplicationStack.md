@@ -1,10 +1,11 @@
 # ManageApplicationStack
 
-_Description_
+[Stack Developers](Actor-StackDeveloper) create, publish, debug different stacks so they share them with developers.
 
 ## Actors
 
-* _Actors_
+* [Stack Developer](Actor-StackDeveloper)
+* [Application Developer](Actor-ApplicationDeveloper)
 
 ## Activities
 
@@ -14,10 +15,16 @@ _Description_
 
 ## Detail Scenarios
 
-* _Scenarios_
+* [Create Application Stack](Scenario-CreateApplicationStack)
+* [Debug Application Stack](Scenario-DebugApplicationStack)
+* [Delete Application Stack](Scenario-DeleteApplicationStack)
+* [Publish Application Stack](Scenario-Publish-Application-Stack)
+* [Select Application Stack](Scenario-SelectApplicationStack)
+* [Test Application Stack](Scenario-TestApplicationStack)
+* [Update Application Stack](Scenario-UpdateApplicationStack)
 
 ## Systems Involved
 
-* _Systems_
-
-
+* [Application Manager](SubSystem-ApplicationManager)
+* [Artifact Repository](SubSystem-ArtifactRepository)
+* [Environment Manager](SubSystem-EnvironmentManager)

@@ -13,16 +13,15 @@ An introductory video that gives a brief overview of [Common Cloud Core](https:/
  * [Operations Engineer](Actor-OperationsManager)
 
 ## High level Use Cases
-
-* [Create Application](UseCases-CreateApplication) - from application stack.
-* [Run Application](UseCases-RunApplication) - on multiple environments, includes debug and execute
-* [Deploy Application](UseCases-DeployApplication) - on multiple environments (Production, Test, etc...)
-* [Manage Application Stack](UseCases-ManageApplicationStack) - includes creation, modification and version control for multiple environments.
-* [Manage Service Template](UseCases-ManageServiceTemplate) - includes creation, modification and version control.
-* [Test Application Stack](UseCases-TestApplicationStack) - make sure the application stack is good in all environments
-* [Manage Infrastructure](UseCases-ManageInfrastructure) - connectivity to multiple clouds and single pane of glass for management.
-* [Create Policies](UseCases-CreatePolicies) - for Infrastructure and Applications running in the system
-* [Create Environments](UseCases-CreateEnvironments) - applications run in different environments including: Production, Test, Dev, etc...
+* [Create Application](UseCase-ManageApplication) - from application stack.
+* [Run Application](UseCase-ManageApplication) - on multiple environments, includes debug and execute
+* [Deploy Application](UseCase-ManageApplication) - on multiple environments (Production, Test, etc...)
+* [Manage Application Stack](UseCase-ManageApplicationStack) - includes creation, modification and version control for multiple environments.
+* [Manage Service Template](UseCase-ManageServiceTemplate) - includes creation, modification and version control.
+* [Test Application Stack](UseCase-TestApplicationStack) - make sure the application stack is good in all environments
+* [Manage Infrastructure](UseCase-ManageInfrastructure) - connectivity to multiple clouds and single pane of glass for management.
+* [Create Policies](UseCase-ManagePolicies) - for Infrastructure and Applications running in the system
+* [Create Environments](UseCase-ManageEnvironments) - applications run in different environments including: Production, Test, Dev, etc...
 
 ![Image](UseCases/UseCases.png)
 
