@@ -49,7 +49,7 @@ how these components work together to fulfill the high level use cases.
 The subsystems of C3 request information from each other to accomplish the use cases of the system.
 This diagram shows how these microservices are connected and what they share between each other.
 
-![Image](Solution/Processs.png)
+![Image](Solution/Process.png)
 
 ## Deployment model
 
