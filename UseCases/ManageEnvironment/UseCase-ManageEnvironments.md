@@ -11,7 +11,7 @@ The [Operations Manager](Actor-OperationsManager) creates and manages these envi
  
 ## Activities
 
-![Image](./UseCases/ManageEnvironments/Activities.png)
+![Image](./UseCases/ManageEnvironment/Activities.png)
 
 * _Activities_
 

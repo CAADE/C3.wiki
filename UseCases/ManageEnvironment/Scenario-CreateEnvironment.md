@@ -1,6 +1,6 @@
 # Scenario CreateEnvironment
 
-![Image](./UseCases/ManageEnvrinoments/CreateEnvironment.png)
+![Image](./UseCases/ManageEnvironment/CreateEnvironment.png)
 
 ### Users
 

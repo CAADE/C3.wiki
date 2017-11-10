@@ -1,4 +1,3 @@
-# Examples of Multiple Environments
 This is shows a simple Node JS application stack that has four different environment configurations.
 Local, Development, Test, and Production
 

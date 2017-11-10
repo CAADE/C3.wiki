@@ -42,7 +42,7 @@ On a file system it can be represented as a project folder.
 ```
 
 Example of service template structure:
-```text
+```
 |--my-service-template/       # root project folder
    |--media/                  # folder with media files
         |--my-script.sh
@@ -97,7 +97,7 @@ Create a stack template.
 ```
 
 Example of stack template structure:
-```text
+```
 |--my-stack-template/
     |--service-A/
         |--service.yaml                    # contains manifest of child service A with reference on service template

@@ -3,7 +3,7 @@
 that other people can then use in the cloud. The Application can take a configuration
 file if needed.
 
-![Image](./Solution/ManageApplication/DeployApplication.png)
+![Image](./UseCases/ManageApplication/DeployApplication.png)
 
 ### Users
 

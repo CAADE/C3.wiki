@@ -4,7 +4,7 @@
 [Stack Developer](Actor-StackDeveloper) interacts with the Operations Manager to create a Service Template.
 This can be created via a web interface, or a yaml representation of the Service Template.
 
-![Image](./UseCase/ManageServiceTemplate/CreateServiceTemplate.png)
+![Image](./UseCases/ManageServiceTemplate/CreateServiceTemplate.png)
 
 ### Users
 

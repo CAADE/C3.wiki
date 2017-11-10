@@ -81,8 +81,6 @@ primary services are running.
 The CCC Architecture contains several subsystems and components. The following is a diagram on
 how these components work together to fulfill the high level use cases.
 
-![Image](SummaryArchitecture.png)
-
 * [Application Analyzer](SubSystem-ApplicationAnalyzer) - Deep learning analytics for application optimization
 * [Application Manager](SubSystem-ApplicationManager) - Manage Applications (Creation, Launch, Destroy, etc...)
 * [Application Orchestrator](SubSystem-ApplicationOrchestrator) - Orchestrate services to serve up an application
