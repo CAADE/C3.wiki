@@ -28,6 +28,7 @@
 		* [Create Policy](Scenario-CreatePolicy)
 		* [Delete Policy](Scenario-DeletePolicy)
 		* [Disable Policy](Scenario-DisablePolicy) 
+		* [Enable Policy](Scenario-Enable-Policy)
 		* [Update Policy](Scenario-UpdatePolicy)
 	* [Manage Service Template](UseCase-ManageServiceTemplate)
 		* [Create Service Template](Scenario-CreateServiceTemplate)

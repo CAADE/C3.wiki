@@ -26,7 +26,7 @@ TBD
 
 Examples on how to use C3
 
-### [Create Application](Scenario-CreateApplication)
+### [Create Application](Scenario-CreateApplication) 
 
 ```
 # C3 app create <Application Name> --stack=<Application Stack>  # creates a new application from selected stack

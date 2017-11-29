@@ -1,5 +1,5 @@
 @startuml
-Actor "actorName" as A
+Actor "Stack Developer" as A
 
 box "ManageServiceTemplate" #lightblue
 participant "common-cloud-core" as S

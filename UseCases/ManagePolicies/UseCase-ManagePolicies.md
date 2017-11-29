@@ -1,10 +1,12 @@
 # ManagePolicies
 
-_Description_
+The [Operations Manager](Actor-OperationsManager) manages the policies of the Hybrid Cloud.
+Policies can be applied to different clouds based on the user, project, and/or group.
+These policies are applied to work requests, resources and clouds.
 
 ## Actors
 
-* _Actors_
+* [Operations Manager](Actor-OperationsManager)
 
 ## Activities
 
@@ -14,7 +16,11 @@ _Description_
 
 ## Detail Scenarios
 
-* _Scenarios_
+* [Check Policy](Scenario-CheckPolicy)
+* [Create Policy](Scenario-CreatePolicy)
+* [Delete Policy](Scenario-DeletePolicy)
+* [Disable Policy](Scenario-DisablePolicy)
+* [Update Policy](Scenario-UpdatePolicy)
 
 ## Systems Involved
 

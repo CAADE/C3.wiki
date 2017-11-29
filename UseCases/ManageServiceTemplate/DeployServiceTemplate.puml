@@ -1,7 +1,7 @@
 @startuml
-Actor "actorName" as A
+Actor "Stack Developer" as A
 
-box "ManageServiceTemplate" #lightblue
+box "Stack Developer Portal" #lightblue
 participant "common-cloud-core" as S
 A -> S : DeployServiceTemplate
 end box

@@ -17,4 +17,4 @@ Common Cloud Core has three Actors of the system.
 * [Create Environments](UseCase-ManageEnvironments) - applications run in different environments including: Production, Test, Dev, etc...
 
 
-![Image](./UseCases/UseCases.png]
+![Image](UseCases/UseCases.png)

@@ -1,23 +1,28 @@
 # ManageInfrastructure
 
-_Description_
+[Operations Manager](Actor-OperationsManager) manages infrastructure in the Private and Public Clouds.
+The C3 architecture should be a passthru to the SDI layers in the Private and Public Clouds.
 
 ## Actors
 
-* _Actors_
+* [Operations Manager](Actor-OperationsManager)
 
 ## Activities
 
 ![Image](./UseCases/ManageInfrastructure/Activities.png)
 
-* _Activities_
+* Manage Compute Resources
+* Manage Storage Resources
+* Manage Network Resources
+* Manage Security Domains
 
 ## Detail Scenarios
 
-* _Scenarios_
+* TBD
 
 ## Systems Involved
 
-* _Systems_
+* [Public Cloud](SubSystem-SDICloud)
+* [Private Cloud](SubSystem-SDICloud)
 
 

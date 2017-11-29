@@ -1,5 +1,5 @@
 @startuml
-Actor "actorName" as A
+Actor "Operations Manager" as A
 
 box "ManagePolicies" #lightblue
 participant "common-cloud-core" as S
