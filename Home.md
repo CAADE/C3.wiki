@@ -7,7 +7,6 @@ components and sections.
 
 An introductory video that gives a brief overview of [Common Cloud Core](https://youtu.be/0s_tC5ZEWM4). There is also a Prezi available [here](https://prezi.com/view/k9fnujGd0nwqTdgYAspD/)
 ## Users
-
  * [Application Developer](Actor-ApplicationDeveloper)
  * [Stack Developer](Actor-StackDeveloper)
  * [Operations Engineer](Actor-OperationsManager)
